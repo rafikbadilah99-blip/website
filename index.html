@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowSpace - Produktivitas Tanpa Batas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="sidebar">
+            <div class="logo-area">
+                <span class="logo-icon">🚀</span>
+                <h2>FlowSpace</h2>
+            </div>
+            <p class="subtitle">Kelola alur kerja dan prioritas tugas kelompokmu dalam satu ruang digital.</p>
+            
+            <div class="task-form">
+                <h3>Tugas Baru</h3>
+                <div class="input-group">
+                    <input type="text" id="task-input" placeholder="Apa yang mau dikerjakan?">
+                </div>
+                <div class="input-group">
+                    <select id="priority-input">
+                        <option value="low">🟢 Prioritas Rendah</option>
+                        <option value="medium">🟡 Prioritas Sedang</option>
+                        <option value="high">🔴 Prioritas Tinggi</option>
+                    </select>
+                </div>
+                <button id="add-btn">Tambah ke Ruang Kerja</button>
+            </div>
+
+            <div class="user-profile">
+                <div class="profile-info">
+                    <div class="avatar">RB</div>
+                    <div class="profile-text">
+                        <h4>Rafik Badilah</h4>
+                        <p>Creator & Developer</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/rafik-badilah-a45466381/" target="_blank" title="LinkedIn">💼 LinkedIn</a>
+                    <a href="https://instagram.com/rafikbaru" target="_blank" title="Instagram">📸 @rafikbaru</a>
+                    <a href="https://tiktok.com/@rafiknewbangettt" target="_blank" title="TikTok">🎵 TikTok</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="workspace-board">
+                <div class="flow-column" id="todo">
+                    <div class="column-header">
+                        <span class="status-dot dot-todo"></span>
+                        <h4>Antrean Tugas</h4>
+                    </div>
+                    <div class="task-list" id="todo-list"></div>
+                </div>
+
+                <div class="flow-column" id="inprogress">
+                    <div class="column-header">
+                        <span class="status-dot dot-progress"></span>
+                        <h4>Sedang Berjalan</h4>
+                    </div>
+                    <div class="task-list" id="inprogress-list"></div>
+                </div>
+
+                <div class="flow-column" id="done">
+                    <div class="column-header">
+                        <span class="status-dot dot-done"></span>
+                        <h4>Telah Selesai</h4>
+                    </div>
+                    <div class="task-list" id="done-list"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
